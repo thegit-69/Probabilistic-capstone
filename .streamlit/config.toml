@@ -1,0 +1,30 @@
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+linkColor = "#4F46E5"
+
+greenColor = "#10B981"
+greenBackgroundColor = "#ECFDF5"
+greenTextColor = "#065F46"
+redColor = "#EF4444"
+redBackgroundColor = "#FEF2F2"
+redTextColor = "#991B1B"
+blueColor = "#3B82F6"
+blueBackgroundColor = "#EFF6FF"
+blueTextColor = "#1E40AF"
+violetColor = "#8B5CF6"
+violetBackgroundColor = "#F5F3FF"
+violetTextColor = "#5B21B6"
+grayColor = "#64748B"
+
+chartCategoricalColors = ["#4F46E5", "#0284C7", "#10B981", "#F59E0B", "#EF4444", "#8B5CF6", "#06B6D4"]
+
+[client]
+showErrorDetails = true
+
+[browser]
+gatherUsageStats = false
