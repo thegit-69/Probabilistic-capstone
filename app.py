@@ -285,7 +285,7 @@ def main():
         </div>
         <div style="display: flex; align-items: center; gap: 0.8rem;">
             <span class="badge-pill badge-best">Engine Online</span>
-            <span style="color: #64748B; font-size: 0.8rem; font-weight: 600;">Two-Sample Z & Welch-t</span>
+            <span style="color: #64748B; font-size: 0.8rem; font-weight: 600;">Two-Sample Z & T-test</span>
         </div>
     </div>
     """, unsafe_allow_html=True)
